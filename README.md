@@ -24,6 +24,6 @@ Tool sederhana berbasis **Node.js** untuk mengambil konten lengkap dari sebuah w
 
 ```bash
 git clone https://github.com/username/repo-name.git
-cd repo-name
+cd Website-scraper
 npm install
 ```
